@@ -1,0 +1,124 @@
+{
+  "items": [
+    {
+      "id": "flashlight",
+      "name": "ĐÈN PIN",
+      "description": "Chiếc đèn pin cầm tay. Dùng để soi những góc tối trong trường.",
+      "icon": "flashlight",
+      "nameEn": "FLASHLIGHT",
+      "descriptionEn": "A handheld flashlight. Use it to light up the dark corners of the school."
+    },
+    {
+      "id": "drawing",
+      "name": "BẢN VẼ",
+      "description": "Bản vẽ bài tập của Minh, cần mang lên bàn đầu để trình bày.",
+      "icon": "item",
+      "nameEn": "DRAWING",
+      "descriptionEn": "Minh's exercise drawing. Bring it to the front desks for the presentation."
+    },
+    {
+      "id": "notebook",
+      "name": "SỔ TAY",
+      "description": "Sổ tay ghi chép môn cơ kết cấu của Minh.",
+      "icon": "item",
+      "nameEn": "NOTEBOOK",
+      "descriptionEn": "Minh's structural mechanics notes."
+    },
+    {
+      "id": "drawing_01",
+      "name": "MẢNH 1 / 6",
+      "description": "Mảnh bản vẽ nhặt được ở 508. Mang đến 505.",
+      "icon": "drawing_01"
+    },
+    {
+      "id": "drawing_02",
+      "name": "MẢNH 2 / 6",
+      "description": "Mảnh bản vẽ nhặt được ở 404. Mang đến 505.",
+      "icon": "drawing_02"
+    },
+    {
+      "id": "drawing_03",
+      "name": "MẢNH 3 / 6",
+      "description": "Mảnh bản vẽ nhặt được ở 207. Mang đến 505.",
+      "icon": "drawing_03"
+    },
+    {
+      "id": "drawing_04",
+      "name": "MẢNH 4 / 6",
+      "description": "Mảnh bản vẽ nhặt được ở 309. Mang đến 505.",
+      "icon": "drawing_04"
+    },
+    {
+      "id": "drawing_05",
+      "name": "MẢNH 5 / 6",
+      "description": "Mảnh bản vẽ nhặt được ở 603. Mang đến 505.",
+      "icon": "drawing_05"
+    },
+    {
+      "id": "drawing_06",
+      "name": "MẢNH 6 / 6",
+      "description": "Mảnh bản vẽ nhặt được ở 609. Mang đến 505.",
+      "icon": "drawing_06"
+    },
+    {
+      "id": "key_207",
+      "name": "CHÌA 207",
+      "description": "Cầm chìa rồi nhấn E tại cửa phòng 207.",
+      "icon": "key_207"
+    },
+    {
+      "id": "key_404",
+      "name": "CHÌA 404",
+      "description": "Cầm chìa rồi nhấn E tại cửa phòng 404.",
+      "icon": "key_404"
+    },
+    {
+      "id": "key_603",
+      "name": "CHÌA 603",
+      "description": "Cầm chìa rồi nhấn E tại cửa phòng 603.",
+      "icon": "key_603"
+    },
+    {
+      "id": "pencil",
+      "name": "BÚT CHÌ",
+      "description": "Hoàn thiện bản vẽ ở phòng 505.",
+      "icon": "pencil"
+    },
+    {
+      "id": "eraser",
+      "name": "TẨY",
+      "description": "Xóa dấu sai trên bản vẽ.",
+      "icon": "eraser"
+    },
+    {
+      "id": "student_card",
+      "name": "THẺ SINH VIÊN",
+      "description": "Nhặt ở phòng 402. Dùng để xác định chủ nhân bản vẽ.",
+      "icon": "student_card"
+    },
+    {
+      "id": "coin",
+      "name": "ĐỒNG VÀNG",
+      "description": "Đổi bút chì ở máy bán hàng tầng 3.",
+      "icon": "coin"
+    },
+    {
+      "id": "bar30",
+      "name": "THANH 30%",
+      "description": "Chọn để cầm. Bấm chuột trái để hồi 30% thể lực.",
+      "icon": "bar30"
+    },
+    {
+      "id": "bar50",
+      "name": "THANH 50%",
+      "description": "Chọn để cầm. Bấm chuột trái để hồi 50% thể lực.",
+      "icon": "bar50"
+    },
+    {
+      "id": "bar100",
+      "name": "THANH 100%",
+      "description": "Chọn để cầm. Bấm chuột trái để hồi 100% thể lực.",
+      "icon": "bar100"
+    }
+  ]
+}

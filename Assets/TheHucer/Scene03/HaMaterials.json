@@ -1,0 +1,202 @@
+{
+  "materials": [
+    {
+      "name": "HA_Faded_Navy_Polo",
+      "color": [
+        0.017999999225139618,
+        0.02800000086426735,
+        0.052000001072883606,
+        1.0
+      ],
+      "texture": "",
+      "glass": false
+    },
+    {
+      "name": "HA_Large_Worn_Cloth_Patch",
+      "color": [
+        0.026000000536441803,
+        0.03799999877810478,
+        0.054999999701976776,
+        1.0
+      ],
+      "texture": "",
+      "glass": false
+    },
+    {
+      "name": "HA_Dirty_Offwhite_Trim",
+      "color": [
+        0.47999998927116394,
+        0.49000000953674316,
+        0.4399999976158142,
+        1.0
+      ],
+      "texture": "",
+      "glass": false
+    },
+    {
+      "name": "HA_Faded_Red_Trim",
+      "color": [
+        0.1899999976158142,
+        0.03500000014901161,
+        0.039000000804662704,
+        1.0
+      ],
+      "texture": "",
+      "glass": false
+    },
+    {
+      "name": "HA_Pale_Ivory_Skin",
+      "color": [
+        0.4300000071525574,
+        0.4399999976158142,
+        0.4000000059604645,
+        1.0
+      ],
+      "texture": "",
+      "glass": false
+    },
+    {
+      "name": "HA_Concept_Face_Front",
+      "color": [
+        0.4300000071525574,
+        0.4399999976158142,
+        0.4000000059604645,
+        1.0
+      ],
+      "texture": "Assets/TheHucer/Scene03/HA_ghost_face_front.png",
+      "glass": false
+    },
+    {
+      "name": "HA_Concept_Face_Left",
+      "color": [
+        0.4300000071525574,
+        0.4399999976158142,
+        0.4000000059604645,
+        1.0
+      ],
+      "texture": "Assets/TheHucer/Scene03/HA_ghost_face_left.png",
+      "glass": false
+    },
+    {
+      "name": "HA_Concept_Face_Right",
+      "color": [
+        0.4300000071525574,
+        0.4399999976158142,
+        0.4000000059604645,
+        1.0
+      ],
+      "texture": "Assets/TheHucer/Scene03/HA_ghost_face_right.png",
+      "glass": false
+    },
+    {
+      "name": "HA_Dark_Brown_Hair",
+      "color": [
+        0.024000000208616257,
+        0.017000000923871994,
+        0.01600000075995922,
+        1.0
+      ],
+      "texture": "",
+      "glass": false
+    },
+    {
+      "name": "HA_Hair_Secondary_Clump",
+      "color": [
+        0.03500000014901161,
+        0.024000000208616257,
+        0.02199999988079071,
+        1.0
+      ],
+      "texture": "",
+      "glass": false
+    },
+    {
+      "name": "HA_Black_Trousers",
+      "color": [
+        0.023000000044703484,
+        0.024000000208616257,
+        0.023000000044703484,
+        1.0
+      ],
+      "texture": "",
+      "glass": false
+    },
+    {
+      "name": "HA_Soles",
+      "color": [
+        0.30000001192092896,
+        0.3199999928474426,
+        0.28999999165534973,
+        1.0
+      ],
+      "texture": "",
+      "glass": false
+    },
+    {
+      "name": "HA_Offwhite_Sneakers",
+      "color": [
+        0.5400000214576721,
+        0.550000011920929,
+        0.5099999904632568,
+        1.0
+      ],
+      "texture": "",
+      "glass": false
+    },
+    {
+      "name": "HA_Ghost_Robe_White",
+      "color": [
+        0.6700000166893005,
+        0.6499999761581421,
+        0.5899999737739563,
+        1.0
+      ],
+      "texture": "",
+      "glass": false
+    },
+    {
+      "name": "HA_Ghost_Robe_Inner_Shadow",
+      "color": [
+        0.3499999940395355,
+        0.3400000035762787,
+        0.3100000023841858,
+        1.0
+      ],
+      "texture": "",
+      "glass": false
+    },
+    {
+      "name": "HA_Ghost_Hem_Black_Stains",
+      "color": [
+        0.03799999877810478,
+        0.032999999821186066,
+        0.029999999329447746,
+        1.0
+      ],
+      "texture": "",
+      "glass": false
+    },
+    {
+      "name": "HA_Ghost_Hem_Dark_Red_Stains",
+      "color": [
+        0.18000000715255737,
+        0.020999999716877937,
+        0.017999999225139618,
+        1.0
+      ],
+      "texture": "",
+      "glass": false
+    },
+    {
+      "name": "HA_White_Robe_Graded_Stains_v05",
+      "color": [
+        0.800000011920929,
+        0.800000011920929,
+        0.800000011920929,
+        1.0
+      ],
+      "texture": "Assets/TheHucer/Scene03/HA_White_Robe_Stains_v05.png",
+      "glass": false
+    }
+  ]
+}

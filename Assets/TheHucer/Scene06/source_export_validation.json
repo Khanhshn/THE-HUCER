@@ -1,0 +1,20 @@
+{
+  "sourceUnchanged": true,
+  "sourceSHA256": "34ea464c7d439903cd056d1ad252a42298b7a807268d57f0a07d135054f0b2be",
+  "secondaryGateLookAt": [
+    9.175750732421875,
+    118.53524780273438,
+    2.2125000953674316
+  ],
+  "meshes": 1365,
+  "vertices": 1518508,
+  "materials": 88,
+  "mainExitGroups": 4,
+  "secondaryExitGroups": 2,
+  "doorParts": 147,
+  "surfaces": {
+    "coplanarPairs": 30988,
+    "trimmedFaces": 22656,
+    "stairReveals": 33
+  }
+}

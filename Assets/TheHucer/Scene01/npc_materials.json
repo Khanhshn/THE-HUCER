@@ -1,0 +1,132 @@
+{
+  "materials": [
+    {
+      "name": "NPC_MALE__NPC_Black",
+      "color": [
+        0.012000000104308128,
+        0.012000000104308128,
+        0.012000000104308128,
+        1.0
+      ],
+      "texture": "",
+      "textureScale": [
+        1,
+        1
+      ],
+      "glass": false,
+      "emission": false
+    },
+    {
+      "name": "NPC_MALE__NPC_Charcoal",
+      "color": [
+        0.03500000014901161,
+        0.03500000014901161,
+        0.03500000014901161,
+        1.0
+      ],
+      "texture": "",
+      "textureScale": [
+        1,
+        1
+      ],
+      "glass": false,
+      "emission": false
+    },
+    {
+      "name": "NPC_MALE__NPC_Dark_Gray",
+      "color": [
+        0.07000000029802322,
+        0.07000000029802322,
+        0.07000000029802322,
+        1.0
+      ],
+      "texture": "",
+      "textureScale": [
+        1,
+        1
+      ],
+      "glass": false,
+      "emission": false
+    },
+    {
+      "name": "NPC_MALE__NPC_Gray",
+      "color": [
+        0.11500000208616257,
+        0.11500000208616257,
+        0.11500000208616257,
+        1.0
+      ],
+      "texture": "",
+      "textureScale": [
+        1,
+        1
+      ],
+      "glass": false,
+      "emission": false
+    },
+    {
+      "name": "NPC_FEMALE__NPC_Black",
+      "color": [
+        0.012000000104308128,
+        0.012000000104308128,
+        0.012000000104308128,
+        1.0
+      ],
+      "texture": "",
+      "textureScale": [
+        1,
+        1
+      ],
+      "glass": false,
+      "emission": false
+    },
+    {
+      "name": "NPC_FEMALE__NPC_Charcoal",
+      "color": [
+        0.03500000014901161,
+        0.03500000014901161,
+        0.03500000014901161,
+        1.0
+      ],
+      "texture": "",
+      "textureScale": [
+        1,
+        1
+      ],
+      "glass": false,
+      "emission": false
+    },
+    {
+      "name": "NPC_FEMALE__NPC_Dark_Gray",
+      "color": [
+        0.07000000029802322,
+        0.07000000029802322,
+        0.07000000029802322,
+        1.0
+      ],
+      "texture": "",
+      "textureScale": [
+        1,
+        1
+      ],
+      "glass": false,
+      "emission": false
+    },
+    {
+      "name": "NPC_FEMALE__NPC_Gray",
+      "color": [
+        0.11500000208616257,
+        0.11500000208616257,
+        0.11500000208616257,
+        1.0
+      ],
+      "texture": "",
+      "textureScale": [
+        1,
+        1
+      ],
+      "glass": false,
+      "emission": false
+    }
+  ]
+}

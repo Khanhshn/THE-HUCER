@@ -1,0 +1,1058 @@
+{
+  "materials": [
+    {
+      "name": "H1_Room506__M_F6_WarmWhitePVC",
+      "sourceName": "M_F6_WarmWhitePVC",
+      "color": [
+        0.7799999713897705,
+        0.7900000214576721,
+        0.7400000095367432,
+        1.0
+      ],
+      "texture": "",
+      "textureScale": [
+        1.0,
+        1.0
+      ],
+      "glass": false,
+      "emission": false
+    },
+    {
+      "name": "H1_Room506__M_F6_DarkSteel",
+      "sourceName": "M_F6_DarkSteel",
+      "color": [
+        0.07500000298023224,
+        0.08500000089406967,
+        0.07999999821186066,
+        1.0
+      ],
+      "texture": "",
+      "textureScale": [
+        1.0,
+        1.0
+      ],
+      "glass": false,
+      "emission": false
+    },
+    {
+      "name": "H1_Room506__M_F6_ClearGlass",
+      "sourceName": "M_F6_ClearGlass",
+      "color": [
+        0.699999988079071,
+        0.8100000023841858,
+        0.8500000238418579,
+        0.10000000149011612
+      ],
+      "texture": "",
+      "textureScale": [
+        1.0,
+        1.0
+      ],
+      "glass": true,
+      "emission": false
+    },
+    {
+      "name": "H1_Room506__M_F6_40cmTilePhoto",
+      "sourceName": "M_F6_40cmTilePhoto",
+      "color": [
+        0.550000011920929,
+        0.5199999809265137,
+        0.4699999988079071,
+        1.0
+      ],
+      "texture": "Assets/TheHucer/Scene01/Textures/H1_Room506__M_F6_40cmTilePhoto.png",
+      "textureScale": [
+        2.5,
+        2.5
+      ],
+      "glass": false,
+      "emission": false
+    },
+    {
+      "name": "H1_Room506__M_F6_CeilingPanels",
+      "sourceName": "M_F6_CeilingPanels",
+      "color": [
+        0.7300000190734863,
+        0.7400000095367432,
+        0.7200000286102295,
+        1.0
+      ],
+      "texture": "Assets/TheHucer/Scene01/Textures/H1_Room506__M_F6_CeilingPanels.png",
+      "textureScale": [
+        1.7999999523162842,
+        1.7999999523162842
+      ],
+      "glass": false,
+      "emission": false
+    },
+    {
+      "name": "H1_Room506__M_F6_PaleBlueGreyPlaster",
+      "sourceName": "M_F6_PaleBlueGreyPlaster",
+      "color": [
+        0.699999988079071,
+        0.7300000190734863,
+        0.7400000095367432,
+        1.0
+      ],
+      "texture": "Assets/TheHucer/Scene01/Textures/H1_Room506__M_F6_PaleBlueGreyPlaster.png",
+      "textureScale": [
+        0.6000000238418579,
+        0.6000000238418579
+      ],
+      "glass": false,
+      "emission": false
+    },
+    {
+      "name": "H1_Room506__M_F6_SlateRollerBlind",
+      "sourceName": "M_F6_SlateRollerBlind",
+      "color": [
+        0.2199999988079071,
+        0.27000001072883606,
+        0.3100000023841858,
+        1.0
+      ],
+      "texture": "",
+      "textureScale": [
+        1.0,
+        1.0
+      ],
+      "glass": false,
+      "emission": false
+    },
+    {
+      "name": "H1_Room506__M_F6_CorridorLowerGrey",
+      "sourceName": "M_F6_CorridorLowerGrey",
+      "color": [
+        0.5099999904632568,
+        0.5,
+        0.49000000953674316,
+        1.0
+      ],
+      "texture": "",
+      "textureScale": [
+        1.0,
+        1.0
+      ],
+      "glass": false,
+      "emission": false
+    },
+    {
+      "name": "H1_Room506__M_F6_RoomSignBlue",
+      "sourceName": "M_F6_RoomSignBlue",
+      "color": [
+        0.017999999225139618,
+        0.05999999865889549,
+        0.30000001192092896,
+        1.0
+      ],
+      "texture": "",
+      "textureScale": [
+        1.0,
+        1.0
+      ],
+      "glass": false,
+      "emission": false
+    },
+    {
+      "name": "H1_Room506__M_F6_SignLetterWhite",
+      "sourceName": "M_F6_SignLetterWhite",
+      "color": [
+        0.8999999761581421,
+        0.8999999761581421,
+        0.8199999928474426,
+        1.0
+      ],
+      "texture": "",
+      "textureScale": [
+        1.0,
+        1.0
+      ],
+      "glass": false,
+      "emission": false
+    },
+    {
+      "name": "H1_Room506__M_F6_CeilingGrid",
+      "sourceName": "M_F6_CeilingGrid",
+      "color": [
+        0.550000011920929,
+        0.5699999928474426,
+        0.550000011920929,
+        1.0
+      ],
+      "texture": "",
+      "textureScale": [
+        1.0,
+        1.0
+      ],
+      "glass": false,
+      "emission": false
+    },
+    {
+      "name": "H1_Room506__M_F6_CeilingLED",
+      "sourceName": "M_F6_CeilingLED",
+      "color": [
+        0.8399999737739563,
+        0.8899999856948853,
+        1.0,
+        1.0
+      ],
+      "texture": "",
+      "textureScale": [
+        1.0,
+        1.0
+      ],
+      "glass": false,
+      "emission": true
+    },
+    {
+      "name": "H1_Room506__M_F6_WornWood",
+      "sourceName": "M_F6_WornWood",
+      "color": [
+        0.5899999737739563,
+        0.38999998569488525,
+        0.1899999976158142,
+        1.0
+      ],
+      "texture": "Assets/TheHucer/Scene01/Textures/H1_Room506__M_F6_WornWood.png",
+      "textureScale": [
+        0.800000011920929,
+        0.800000011920929
+      ],
+      "glass": false,
+      "emission": false
+    },
+    {
+      "name": "H1_Room506__M_F6_LobbyDarkWood",
+      "sourceName": "M_F6_LobbyDarkWood",
+      "color": [
+        0.25,
+        0.10999999940395355,
+        0.054999999701976776,
+        1.0
+      ],
+      "texture": "",
+      "textureScale": [
+        1.0,
+        1.0
+      ],
+      "glass": false,
+      "emission": false
+    },
+    {
+      "name": "H1_Room506__M_F6_RecessDark",
+      "sourceName": "M_F6_RecessDark",
+      "color": [
+        0.02500000037252903,
+        0.029999999329447746,
+        0.03200000151991844,
+        1.0
+      ],
+      "texture": "",
+      "textureScale": [
+        1.0,
+        1.0
+      ],
+      "glass": false,
+      "emission": false
+    },
+    {
+      "name": "H1_Room506__M_F6_TealFan",
+      "sourceName": "M_F6_TealFan",
+      "color": [
+        0.2199999988079071,
+        0.4699999988079071,
+        0.4099999964237213,
+        1.0
+      ],
+      "texture": "",
+      "textureScale": [
+        1.0,
+        1.0
+      ],
+      "glass": false,
+      "emission": false
+    },
+    {
+      "name": "H1_Room506__M_F6_Chalkboard",
+      "sourceName": "M_F6_Chalkboard",
+      "color": [
+        0.05000000074505806,
+        0.18000000715255737,
+        0.15000000596046448,
+        1.0
+      ],
+      "texture": "Assets/TheHucer/Scene01/Textures/H1_Room506__M_F6_Chalkboard.png",
+      "textureScale": [
+        0.23000000417232513,
+        0.23000000417232513
+      ],
+      "glass": false,
+      "emission": false
+    },
+    {
+      "name": "H1_Room506__M_F6_ChalkMarks",
+      "sourceName": "M_F6_ChalkMarks",
+      "color": [
+        0.5799999833106995,
+        0.6399999856948853,
+        0.5899999737739563,
+        1.0
+      ],
+      "texture": "",
+      "textureScale": [
+        1.0,
+        1.0
+      ],
+      "glass": false,
+      "emission": false
+    },
+    {
+      "name": "H1_Room506__M_F6_ProjectorBeige",
+      "sourceName": "M_F6_ProjectorBeige",
+      "color": [
+        0.41999998688697815,
+        0.4300000071525574,
+        0.3499999940395355,
+        1.0
+      ],
+      "texture": "",
+      "textureScale": [
+        1.0,
+        1.0
+      ],
+      "glass": false,
+      "emission": false
+    },
+    {
+      "name": "H1_Room506__M_F6_DeskVarnishVariant_1",
+      "sourceName": "M_F6_DeskVarnishVariant_1",
+      "color": [
+        0.5899999737739563,
+        0.38999998569488525,
+        0.1899999976158142,
+        1.0
+      ],
+      "texture": "",
+      "textureScale": [
+        1.0,
+        1.0
+      ],
+      "glass": false,
+      "emission": false
+    },
+    {
+      "name": "H1_Room506__M_F6_OffWhiteSteel",
+      "sourceName": "M_F6_OffWhiteSteel",
+      "color": [
+        0.6600000262260437,
+        0.6800000071525574,
+        0.6299999952316284,
+        1.0
+      ],
+      "texture": "",
+      "textureScale": [
+        1.0,
+        1.0
+      ],
+      "glass": false,
+      "emission": false
+    },
+    {
+      "name": "H1_Room506__M_F6_DeskVarnishVariant_2",
+      "sourceName": "M_F6_DeskVarnishVariant_2",
+      "color": [
+        0.5899999737739563,
+        0.38999998569488525,
+        0.1899999976158142,
+        1.0
+      ],
+      "texture": "",
+      "textureScale": [
+        1.0,
+        1.0
+      ],
+      "glass": false,
+      "emission": false
+    },
+    {
+      "name": "H1_Room506__M_F6_DeskVarnishVariant_0",
+      "sourceName": "M_F6_DeskVarnishVariant_0",
+      "color": [
+        0.5899999737739563,
+        0.38999998569488525,
+        0.1899999976158142,
+        1.0
+      ],
+      "texture": "",
+      "textureScale": [
+        1.0,
+        1.0
+      ],
+      "glass": false,
+      "emission": false
+    },
+    {
+      "name": "MINH__HUCE_Navy_Flat",
+      "sourceName": "HUCE_Navy_Flat",
+      "color": [
+        0.024000000208616257,
+        0.03200000151991844,
+        0.06499999761581421,
+        1.0
+      ],
+      "texture": "",
+      "textureScale": [
+        1.0,
+        1.0
+      ],
+      "glass": false,
+      "emission": false
+    },
+    {
+      "name": "MINH__HUCE_White_Flat",
+      "sourceName": "HUCE_White_Flat",
+      "color": [
+        0.7699999809265137,
+        0.7900000214576721,
+        0.7900000214576721,
+        1.0
+      ],
+      "texture": "",
+      "textureScale": [
+        1.0,
+        1.0
+      ],
+      "glass": false,
+      "emission": false
+    },
+    {
+      "name": "MINH__Skin_Flat",
+      "sourceName": "Skin_Flat",
+      "color": [
+        0.4699999988079071,
+        0.3269999921321869,
+        0.23000000417232513,
+        1.0
+      ],
+      "texture": "",
+      "textureScale": [
+        1.0,
+        1.0
+      ],
+      "glass": false,
+      "emission": false
+    },
+    {
+      "name": "MINH__MINH_Reference_front",
+      "sourceName": "MINH_Reference_front",
+      "color": [
+        0.5,
+        0.3499999940395355,
+        0.25,
+        1.0
+      ],
+      "texture": "Assets/TheHucer/Scene01/Textures/MINH__MINH_Reference_front.png",
+      "textureScale": [
+        1.0,
+        1.0
+      ],
+      "glass": false,
+      "emission": false
+    },
+    {
+      "name": "MINH__MINH_Reference_left",
+      "sourceName": "MINH_Reference_left",
+      "color": [
+        0.5,
+        0.3499999940395355,
+        0.25,
+        1.0
+      ],
+      "texture": "Assets/TheHucer/Scene01/Textures/MINH__MINH_Reference_left.png",
+      "textureScale": [
+        1.0,
+        1.0
+      ],
+      "glass": false,
+      "emission": false
+    },
+    {
+      "name": "MINH__MINH_Reference_right",
+      "sourceName": "MINH_Reference_right",
+      "color": [
+        0.5,
+        0.3499999940395355,
+        0.25,
+        1.0
+      ],
+      "texture": "Assets/TheHucer/Scene01/Textures/MINH__MINH_Reference_right.png",
+      "textureScale": [
+        1.0,
+        1.0
+      ],
+      "glass": false,
+      "emission": false
+    },
+    {
+      "name": "MINH__Hair_Black_Flat",
+      "sourceName": "Hair_Black_Flat",
+      "color": [
+        0.017999999225139618,
+        0.01899999938905239,
+        0.019999999552965164,
+        1.0
+      ],
+      "texture": "",
+      "textureScale": [
+        1.0,
+        1.0
+      ],
+      "glass": false,
+      "emission": false
+    },
+    {
+      "name": "MINH__Trousers_Flat",
+      "sourceName": "Trousers_Flat",
+      "color": [
+        0.02199999988079071,
+        0.023000000044703484,
+        0.024000000208616257,
+        1.0
+      ],
+      "texture": "",
+      "textureScale": [
+        1.0,
+        1.0
+      ],
+      "glass": false,
+      "emission": false
+    },
+    {
+      "name": "MINH__Sole_Flat",
+      "sourceName": "Sole_Flat",
+      "color": [
+        0.6499999761581421,
+        0.6700000166893005,
+        0.6700000166893005,
+        1.0
+      ],
+      "texture": "",
+      "textureScale": [
+        1.0,
+        1.0
+      ],
+      "glass": false,
+      "emission": false
+    },
+    {
+      "name": "MINH__Shoes_Flat",
+      "sourceName": "Shoes_Flat",
+      "color": [
+        0.800000011920929,
+        0.8100000023841858,
+        0.800000011920929,
+        1.0
+      ],
+      "texture": "",
+      "textureScale": [
+        1.0,
+        1.0
+      ],
+      "glass": false,
+      "emission": false
+    },
+    {
+      "name": "MINH__MINH_Ivy_Close_Cropped",
+      "sourceName": "MINH_Ivy_Close_Cropped",
+      "color": [
+        0.02800000086426735,
+        0.027000000700354576,
+        0.026000000536441803,
+        1.0
+      ],
+      "texture": "",
+      "textureScale": [
+        1.0,
+        1.0
+      ],
+      "glass": false,
+      "emission": false
+    },
+    {
+      "name": "NAM__HUCE_Navy_Flat",
+      "sourceName": "HUCE_Navy_Flat",
+      "color": [
+        0.024000000208616257,
+        0.03200000151991844,
+        0.06499999761581421,
+        1.0
+      ],
+      "texture": "",
+      "textureScale": [
+        1.0,
+        1.0
+      ],
+      "glass": false,
+      "emission": false
+    },
+    {
+      "name": "NAM__HUCE_White_Flat",
+      "sourceName": "HUCE_White_Flat",
+      "color": [
+        0.7699999809265137,
+        0.7900000214576721,
+        0.7900000214576721,
+        1.0
+      ],
+      "texture": "",
+      "textureScale": [
+        1.0,
+        1.0
+      ],
+      "glass": false,
+      "emission": false
+    },
+    {
+      "name": "NAM__Skin_Flat",
+      "sourceName": "Skin_Flat",
+      "color": [
+        0.4699999988079071,
+        0.3269999921321869,
+        0.23000000417232513,
+        1.0
+      ],
+      "texture": "",
+      "textureScale": [
+        1.0,
+        1.0
+      ],
+      "glass": false,
+      "emission": false
+    },
+    {
+      "name": "NAM__Hair_Black_Flat",
+      "sourceName": "Hair_Black_Flat",
+      "color": [
+        0.017999999225139618,
+        0.01899999938905239,
+        0.019999999552965164,
+        1.0
+      ],
+      "texture": "",
+      "textureScale": [
+        1.0,
+        1.0
+      ],
+      "glass": false,
+      "emission": false
+    },
+    {
+      "name": "NAM__Trousers_Flat",
+      "sourceName": "Trousers_Flat",
+      "color": [
+        0.27000001072883606,
+        0.4000000059604645,
+        0.5299999713897705,
+        1.0
+      ],
+      "texture": "",
+      "textureScale": [
+        1.0,
+        1.0
+      ],
+      "glass": false,
+      "emission": false
+    },
+    {
+      "name": "NAM__Sole_Flat",
+      "sourceName": "Sole_Flat",
+      "color": [
+        0.6499999761581421,
+        0.6700000166893005,
+        0.6700000166893005,
+        1.0
+      ],
+      "texture": "",
+      "textureScale": [
+        1.0,
+        1.0
+      ],
+      "glass": false,
+      "emission": false
+    },
+    {
+      "name": "NAM__Shoes_Flat",
+      "sourceName": "Shoes_Flat",
+      "color": [
+        0.800000011920929,
+        0.8100000023841858,
+        0.800000011920929,
+        1.0
+      ],
+      "texture": "",
+      "textureScale": [
+        1.0,
+        1.0
+      ],
+      "glass": false,
+      "emission": false
+    },
+    {
+      "name": "NAM__NAM_New_Face_front",
+      "sourceName": "NAM_New_Face_front",
+      "color": [
+        0.4300000071525574,
+        0.3100000023841858,
+        0.23000000417232513,
+        1.0
+      ],
+      "texture": "Assets/TheHucer/Scene01/Textures/NAM__NAM_New_Face_front.png",
+      "textureScale": [
+        1.0,
+        1.0
+      ],
+      "glass": false,
+      "emission": false
+    },
+    {
+      "name": "NAM__NAM_New_Face_left",
+      "sourceName": "NAM_New_Face_left",
+      "color": [
+        0.4300000071525574,
+        0.3100000023841858,
+        0.23000000417232513,
+        1.0
+      ],
+      "texture": "Assets/TheHucer/Scene01/Textures/NAM__NAM_New_Face_left.png",
+      "textureScale": [
+        1.0,
+        1.0
+      ],
+      "glass": false,
+      "emission": false
+    },
+    {
+      "name": "NAM__NAM_New_Face_right",
+      "sourceName": "NAM_New_Face_right",
+      "color": [
+        0.4300000071525574,
+        0.3100000023841858,
+        0.23000000417232513,
+        1.0
+      ],
+      "texture": "Assets/TheHucer/Scene01/Textures/NAM__NAM_New_Face_right.png",
+      "textureScale": [
+        1.0,
+        1.0
+      ],
+      "glass": false,
+      "emission": false
+    },
+    {
+      "name": "NAM__NAM_New_Head_Skin",
+      "sourceName": "NAM_New_Head_Skin",
+      "color": [
+        0.4300000071525574,
+        0.3100000023841858,
+        0.23000000417232513,
+        1.0
+      ],
+      "texture": "",
+      "textureScale": [
+        1.0,
+        1.0
+      ],
+      "glass": false,
+      "emission": false
+    },
+    {
+      "name": "NAM__NAM_New_Hair_Black",
+      "sourceName": "NAM_New_Hair_Black",
+      "color": [
+        0.017999999225139618,
+        0.017999999225139618,
+        0.01899999938905239,
+        1.0
+      ],
+      "texture": "",
+      "textureScale": [
+        1.0,
+        1.0
+      ],
+      "glass": false,
+      "emission": false
+    },
+    {
+      "name": "NAM__NAM_New_Hair_Facet",
+      "sourceName": "NAM_New_Hair_Facet",
+      "color": [
+        0.027000000700354576,
+        0.027000000700354576,
+        0.02800000086426735,
+        1.0
+      ],
+      "texture": "",
+      "textureScale": [
+        1.0,
+        1.0
+      ],
+      "glass": false,
+      "emission": false
+    },
+    {
+      "name": "NAM__NAM_Hair_v04_Matte_Black",
+      "sourceName": "NAM_Hair_v04_Matte_Black",
+      "color": [
+        0.017999999225139618,
+        0.01899999938905239,
+        0.019999999552965164,
+        1.0
+      ],
+      "texture": "",
+      "textureScale": [
+        1.0,
+        1.0
+      ],
+      "glass": false,
+      "emission": false
+    },
+    {
+      "name": "NAM__NAM_Hair_v04_Swept_Masses",
+      "sourceName": "NAM_Hair_v04_Swept_Masses",
+      "color": [
+        0.024000000208616257,
+        0.02500000037252903,
+        0.026000000536441803,
+        1.0
+      ],
+      "texture": "",
+      "textureScale": [
+        1.0,
+        1.0
+      ],
+      "glass": false,
+      "emission": false
+    },
+    {
+      "name": "AN__Suit_Charcoal_Flat",
+      "sourceName": "Suit_Charcoal_Flat",
+      "color": [
+        0.03200000151991844,
+        0.029999999329447746,
+        0.03099999949336052,
+        1.0
+      ],
+      "texture": "",
+      "textureScale": [
+        1.0,
+        1.0
+      ],
+      "glass": false,
+      "emission": false
+    },
+    {
+      "name": "AN__Shirt_Offwhite_Flat",
+      "sourceName": "Shirt_Offwhite_Flat",
+      "color": [
+        0.6800000071525574,
+        0.6499999761581421,
+        0.5799999833106995,
+        1.0
+      ],
+      "texture": "",
+      "textureScale": [
+        1.0,
+        1.0
+      ],
+      "glass": false,
+      "emission": false
+    },
+    {
+      "name": "AN__HUCE_White_Flat",
+      "sourceName": "HUCE_White_Flat",
+      "color": [
+        0.7699999809265137,
+        0.7900000214576721,
+        0.7900000214576721,
+        1.0
+      ],
+      "texture": "",
+      "textureScale": [
+        1.0,
+        1.0
+      ],
+      "glass": false,
+      "emission": false
+    },
+    {
+      "name": "AN__Belt_Black",
+      "sourceName": "Belt_Black",
+      "color": [
+        0.014000000432133675,
+        0.013000000268220901,
+        0.012000000104308128,
+        1.0
+      ],
+      "texture": "",
+      "textureScale": [
+        1.0,
+        1.0
+      ],
+      "glass": false,
+      "emission": false
+    },
+    {
+      "name": "AN__Skin_Flat",
+      "sourceName": "Skin_Flat",
+      "color": [
+        0.4699999988079071,
+        0.3269999921321869,
+        0.23000000417232513,
+        1.0
+      ],
+      "texture": "",
+      "textureScale": [
+        1.0,
+        1.0
+      ],
+      "glass": false,
+      "emission": false
+    },
+    {
+      "name": "AN__AN_Reference_front",
+      "sourceName": "AN_Reference_front",
+      "color": [
+        0.5,
+        0.3499999940395355,
+        0.25,
+        1.0
+      ],
+      "texture": "Assets/TheHucer/Scene01/Textures/AN__AN_Reference_front.png",
+      "textureScale": [
+        1.0,
+        1.0
+      ],
+      "glass": false,
+      "emission": false
+    },
+    {
+      "name": "AN__AN_Reference_left",
+      "sourceName": "AN_Reference_left",
+      "color": [
+        0.5,
+        0.3499999940395355,
+        0.25,
+        1.0
+      ],
+      "texture": "Assets/TheHucer/Scene01/Textures/AN__AN_Reference_left.png",
+      "textureScale": [
+        1.0,
+        1.0
+      ],
+      "glass": false,
+      "emission": false
+    },
+    {
+      "name": "AN__AN_Reference_right",
+      "sourceName": "AN_Reference_right",
+      "color": [
+        0.5,
+        0.3499999940395355,
+        0.25,
+        1.0
+      ],
+      "texture": "Assets/TheHucer/Scene01/Textures/AN__AN_Reference_right.png",
+      "textureScale": [
+        1.0,
+        1.0
+      ],
+      "glass": false,
+      "emission": false
+    },
+    {
+      "name": "AN__Hair_Black_Flat",
+      "sourceName": "Hair_Black_Flat",
+      "color": [
+        0.017999999225139618,
+        0.01899999938905239,
+        0.019999999552965164,
+        1.0
+      ],
+      "texture": "",
+      "textureScale": [
+        1.0,
+        1.0
+      ],
+      "glass": false,
+      "emission": false
+    },
+    {
+      "name": "AN__Glasses_Gold",
+      "sourceName": "Glasses_Gold",
+      "color": [
+        0.49000000953674316,
+        0.3199999928474426,
+        0.08500000089406967,
+        1.0
+      ],
+      "texture": "",
+      "textureScale": [
+        1.0,
+        1.0
+      ],
+      "glass": true,
+      "emission": false
+    },
+    {
+      "name": "AN__Trousers_Flat",
+      "sourceName": "Trousers_Flat",
+      "color": [
+        0.02199999988079071,
+        0.023000000044703484,
+        0.024000000208616257,
+        1.0
+      ],
+      "texture": "",
+      "textureScale": [
+        1.0,
+        1.0
+      ],
+      "glass": false,
+      "emission": false
+    },
+    {
+      "name": "AN__Sole_Flat",
+      "sourceName": "Sole_Flat",
+      "color": [
+        0.012000000104308128,
+        0.012000000104308128,
+        0.013000000268220901,
+        1.0
+      ],
+      "texture": "",
+      "textureScale": [
+        1.0,
+        1.0
+      ],
+      "glass": false,
+      "emission": false
+    },
+    {
+      "name": "AN__Shoes_Flat",
+      "sourceName": "Shoes_Flat",
+      "color": [
+        0.017999999225139618,
+        0.017999999225139618,
+        0.01899999938905239,
+        1.0
+      ],
+      "texture": "",
+      "textureScale": [
+        1.0,
+        1.0
+      ],
+      "glass": false,
+      "emission": false
+    }
+  ]
+}

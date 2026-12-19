@@ -1,0 +1,10 @@
+{
+  "id": "scene01-oral-exam-placeholder-v1",
+  "questions": [
+    { "prompt": "Câu hỏi 1 — Nội dung sẽ được bổ sung sau.", "choices": ["Đáp án A", "Đáp án B", "Đáp án C", "Đáp án D"], "correctIndex": 0 },
+    { "prompt": "Câu hỏi 2 — Nội dung sẽ được bổ sung sau.", "choices": ["Đáp án A", "Đáp án B", "Đáp án C", "Đáp án D"], "correctIndex": 0 },
+    { "prompt": "Câu hỏi 3 — Nội dung sẽ được bổ sung sau.", "choices": ["Đáp án A", "Đáp án B", "Đáp án C", "Đáp án D"], "correctIndex": 0 },
+    { "prompt": "Câu hỏi 4 — Nội dung sẽ được bổ sung sau.", "choices": ["Đáp án A", "Đáp án B", "Đáp án C", "Đáp án D"], "correctIndex": 0 },
+    { "prompt": "Câu hỏi 5 — Nội dung sẽ được bổ sung sau.", "choices": ["Đáp án A", "Đáp án B", "Đáp án C", "Đáp án D"], "correctIndex": 0 }
+  ]
+}
